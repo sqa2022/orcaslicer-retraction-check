@@ -1,0 +1,92 @@
+{
+  "Bambu-A1-mini": {
+    "project_off": {
+      "version": "2.5.3",
+      "effective_setting": 0,
+      "retractions": 560,
+      "motion_commands": 8791,
+      "motion_sha256": "988930b581664530d439c1dbd2307f6b301c5a0d1c1505d5c7819c7670e5a654"
+    },
+    "project_on": {
+      "version": "2.5.3",
+      "effective_setting": 1,
+      "retractions": 373,
+      "motion_commands": 8367,
+      "motion_sha256": "54e436b99c5fdb6702498427ab42f5d203478b6887fe2b171fe0834cbb9747d8"
+    },
+    "force_off_from_on": {
+      "version": "2.5.3",
+      "effective_setting": 0,
+      "retractions": 560,
+      "motion_commands": 8791,
+      "motion_sha256": "988930b581664530d439c1dbd2307f6b301c5a0d1c1505d5c7819c7670e5a654"
+    },
+    "force_off_from_off": {
+      "version": "2.5.3",
+      "effective_setting": 0,
+      "retractions": 560,
+      "motion_commands": 8791,
+      "motion_sha256": "988930b581664530d439c1dbd2307f6b301c5a0d1c1505d5c7819c7670e5a654"
+    },
+    "force_on_from_off": {
+      "version": "2.5.3",
+      "effective_setting": 1,
+      "retractions": 373,
+      "motion_commands": 8367,
+      "motion_sha256": "54e436b99c5fdb6702498427ab42f5d203478b6887fe2b171fe0834cbb9747d8"
+    },
+    "install_preference": {
+      "version": "2.5.3",
+      "effective_setting": 1,
+      "retractions": 373,
+      "motion_commands": 8367,
+      "motion_sha256": "54e436b99c5fdb6702498427ab42f5d203478b6887fe2b171fe0834cbb9747d8"
+    },
+    "install_preference_honored": false
+  },
+  "Prusa-MK3S": {
+    "project_off": {
+      "version": "2.5.3",
+      "effective_setting": 0,
+      "retractions": 706,
+      "motion_commands": 12430,
+      "motion_sha256": "46c461653644d312538b69e3488087dcb33e880dae28b714ea89eba44ae00544"
+    },
+    "project_on": {
+      "version": "2.5.3",
+      "effective_setting": 1,
+      "retractions": 567,
+      "motion_commands": 12111,
+      "motion_sha256": "bdc8e86b766d2ae4376592fee4ea6bd649305204720a33c5a5c0ec63465c85ed"
+    },
+    "force_off_from_on": {
+      "version": "2.5.3",
+      "effective_setting": 0,
+      "retractions": 706,
+      "motion_commands": 12430,
+      "motion_sha256": "46c461653644d312538b69e3488087dcb33e880dae28b714ea89eba44ae00544"
+    },
+    "force_off_from_off": {
+      "version": "2.5.3",
+      "effective_setting": 0,
+      "retractions": 706,
+      "motion_commands": 12430,
+      "motion_sha256": "46c461653644d312538b69e3488087dcb33e880dae28b714ea89eba44ae00544"
+    },
+    "force_on_from_off": {
+      "version": "2.5.3",
+      "effective_setting": 1,
+      "retractions": 567,
+      "motion_commands": 12111,
+      "motion_sha256": "bdc8e86b766d2ae4376592fee4ea6bd649305204720a33c5a5c0ec63465c85ed"
+    },
+    "install_preference": {
+      "version": "2.5.3",
+      "effective_setting": 1,
+      "retractions": 567,
+      "motion_commands": 12111,
+      "motion_sha256": "bdc8e86b766d2ae4376592fee4ea6bd649305204720a33c5a5c0ec63465c85ed"
+    },
+    "install_preference_honored": false
+  }
+}
